@@ -5,11 +5,8 @@ description: A selection of my oil paintings.
 ---
 
 <section class="painting-featured" aria-label="Featured painting">
-  <h2>Sushi</h2>
   <figure><a href="{{ '/pages/painting/media/Sushi.png' | relative_url }}" target="_blank" rel="noopener" aria-label="Open full-size Sushi painting in a new tab"><img src="{{ '/pages/painting/media/Sushi.png' | relative_url }}" alt="Sushi, an oil painting by Jacob Hermann-Traxler" loading="eager"></a></figure>
 </section>
-
-## More Paintings
 
 <section class="painting-gallery" aria-label="More oil paintings">
   <figure><a href="{{ '/pages/painting/media/img_3988.jpg' | relative_url }}" target="_blank" rel="noopener" aria-label="Open full-size oil painting in a new tab"><img src="{{ '/pages/painting/media/img_3988.jpg' | relative_url }}" alt="Oil painting by Jacob Hermann-Traxler" loading="lazy"></a></figure>
