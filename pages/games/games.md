@@ -1,13 +1,65 @@
 ---
 layout: default
 title: Games
-description: Independent games and prototypes I’ve made with small teams.
+description: A collection of games and prototypes I’ve created with small teams.
 ---
 
-## Completed Games
-* [Stellar Archipelago](https://store.steampowered.com/app/3295680/Stellar_Archipelago/?curator_clanid=45082142)
-* [Merchant Isle](https://store.steampowered.com/app/2722600/Merchant_Isle/)
-* [Q2K](https://bunppang.itch.io/q2k)
-* [Evolving Companions](https://gogodinosaur.itch.io/evolving-companions)
-* [Hex Caverns](https://gogodinosaur.itch.io/hex-caverns)
-* [More](https://gogodinosaur.itch.io/)
+<section class="project-grid" aria-label="Games">
+  <article class="project-card project-current">
+    <img src="{{ '/Media/StellarArchipelago_MainCapsule.png' | relative_url }}" alt="Stellar Archipelago game art showing an explorer on an asteroid beneath the game title" loading="lazy">
+    <div class="project-card-copy">
+      <p class="card-label">Completed game</p>
+      <h2>Stellar Archipelago</h2>
+      <p>A resource collection and building game about shaping a chain of worlds.</p>
+      <a class="card-link" href="https://store.steampowered.com/app/3295680/Stellar_Archipelago/?curator_clanid=45082142">Visit the Steam page <span aria-hidden="true">↗</span></a>
+    </div>
+  </article>
+
+
+
+  <article class="project-card project-released">
+    <img src="{{ '/Media/MerchantIsleCapsule_616x353.jpg' | relative_url }}" alt="Merchant Isle game art: a colorful island rising from the sea" loading="lazy">
+    <div class="project-card-copy">
+      <p class="card-label">Completed game · free to play</p>
+      <h2>Merchant Isle</h2>
+      <p>A cozy adventure made with a small team of fellow developers.</p>
+      <a class="card-link" href="https://store.steampowered.com/app/2722600/Merchant_Isle/">Play on Steam <span aria-hidden="true">↗</span></a>
+    </div>
+  </article>
+  <article class="project-card project-released">
+    <img src="{{ '/Media/Q2KCapsule.png' | relative_url }}" alt="Colorful pixel art title for Q2K" loading="lazy">
+    <div class="project-card-copy">
+      <p class="card-label">Completed game</p>
+      <h2>Q2K</h2>
+      <p>A retro-styled game built around a bold pixel art look.</p>
+      <a class="card-link" href="https://bunppang.itch.io/q2k">Play Q2K <span aria-hidden="true">↗</span></a>
+    </div>
+  </article>
+  <article class="project-card project-released">
+    <img src="{{ '/Media/EvolvingCompanionsCapsule.png' | relative_url }}" alt="Pixel art companions in Evolving Companions" loading="lazy">
+    <div class="project-card-copy">
+      <p class="card-label">Completed game</p>
+      <h2>Evolving Companions</h2>
+      <p>Meet and grow a collection of pixel art companions.</p>
+      <a class="card-link" href="https://gogodinosaur.itch.io/evolving-companions">Play Evolving Companions <span aria-hidden="true">↗</span></a>
+    </div>
+  </article>
+  <article class="project-card project-released">
+    <img src="{{ '/Media/HexCavernsCapsule.png' | relative_url }}" alt="Hex based dungeon gameplay from Hex Caverns" loading="lazy">
+    <div class="project-card-copy">
+      <p class="card-label">Completed game</p>
+      <h2>Hex Caverns</h2>
+      <p>Explore a dangerous dungeon built from hexagonal rooms.</p>
+      <a class="card-link" href="https://gogodinosaur.itch.io/hex-caverns">Play Hex Caverns <span aria-hidden="true">↗</span></a>
+    </div>
+  </article>
+  <article class="project-card project-released">
+    <img src="{{ '/Media/DinoBanner_SeeMore.png' | relative_url }}" alt="Pixel art dinosaur" loading="lazy">
+    <div class="project-card-copy">
+      <p class="card-label">More projects</p>
+      <h2>More games</h2>
+      <p>Browse more games and experiments on itch.io.</p>
+      <a class="card-link" href="https://gogodinosaur.itch.io/">See all projects <span aria-hidden="true">↗</span></a>
+    </div>
+  </article>
+</section>

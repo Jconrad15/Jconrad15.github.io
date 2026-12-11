@@ -18,7 +18,7 @@ description: Game developer, educator, and patent agent building playful systems
   <article class="project-card project-current">
     <img src="{{ '/Media/StellarArchipelago_MainCapsule.png' | relative_url }}" alt="Stellar Archipelago game art showing an explorer on an asteroid beneath the game title" loading="lazy">
     <div class="project-card-copy">
-      <p class="card-label">In development</p>
+      <p class="card-label">Released</p>
       <h2>Stellar Archipelago</h2>
       <p>A resource collection and building game about shaping a chain of worlds.</p>
       <a class="card-link" href="https://store.steampowered.com/app/3295680/Stellar_Archipelago/?curator_clanid=45082142">Purchase on Steam <span aria-hidden="true">↗</span></a>
