@@ -60,6 +60,34 @@ img { max-width: 100%; height: auto; }
 .main-content > img { display: block; margin: 1rem auto; }
 #content a:focus-visible, .site-nav a:focus-visible { outline: 3px solid #e5a642; outline-offset: 3px; }
 
+.about-hero {
+  display: grid;
+  grid-template-columns: minmax(14rem, .8fr) minmax(0, 1.2fr);
+  align-items: center;
+  gap: 2rem;
+  margin: .5rem 0 2rem;
+}
+.about-portrait {
+  display: block;
+  width: 100%;
+  max-width: 22rem;
+  height: auto;
+  margin: 0 auto;
+  border-radius: .7rem;
+}
+.about-eyebrow {
+  margin-bottom: .65rem;
+  color: var(--accent);
+  font-size: .8rem;
+  font-weight: 700;
+  letter-spacing: .06em;
+}
+.about-hero-copy h2 { margin-top: 0; font-size: clamp(2rem, 4vw, 3rem); }
+.about-lead { color: var(--muted); font-size: 1.12rem; line-height: 1.75; }
+.about-story { max-width: 54rem; margin: 0 auto; }
+.about-focus { padding-left: 1.35rem; }
+.about-focus li { margin-bottom: .55rem; }
+.resume-button { margin-top: .5rem; }
 .painting-featured { max-width: 23rem; margin: 1.25rem auto 2.5rem; }
 .painting-featured h2 { margin-bottom: .8rem; }
 .painting-featured figure {
@@ -106,6 +134,8 @@ img { max-width: 100%; height: auto; }
   .page-header { padding: 2rem 1rem 1.5rem; }
   .main-content { padding: 1.75rem 1.1rem 1rem; }
   .project-grid { grid-template-columns: 1fr; }
+  .about-hero { grid-template-columns: 1fr; gap: 1.25rem; }
+  .about-portrait { max-width: 20rem; }
   .project-current { min-height: 18rem; }
   .site-footer { flex-direction: column; }
 }
