@@ -60,6 +60,32 @@ img { max-width: 100%; height: auto; }
 .main-content > img { display: block; margin: 1rem auto; }
 #content a:focus-visible, .site-nav a:focus-visible { outline: 3px solid #e5a642; outline-offset: 3px; }
 
+.painting-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  align-items: start;
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+.painting-gallery figure {
+  margin: 0;
+  padding: .4rem;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: .6rem;
+  background: white;
+  box-shadow: 0 8px 24px rgba(31,43,54,.06);
+}
+.painting-gallery a { display: block; border-radius: .25rem; }
+.painting-gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: .25rem;
+  transition: transform .2s ease;
+}
+.painting-gallery a:hover img { transform: scale(1.025); }
+.painting-gallery a:focus-visible { outline: 3px solid #e5a642; outline-offset: 3px; }
 @media (max-width: 640px) {
   .page-header { padding: 2rem 1rem 1.5rem; }
   .main-content { padding: 1.75rem 1.1rem 1rem; }
