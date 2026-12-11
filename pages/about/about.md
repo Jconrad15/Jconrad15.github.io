@@ -5,7 +5,7 @@ description: Creativity + technology
 ---
 
 <section class="about-hero" aria-labelledby="about-name">
-  <img class="about-portrait" src="{{ '/pages/about/media/JakeWithArt.jpg' | relative_url }}" alt="Jacob standing with one of his paintings" loading="eager">
+  <img class="about-portrait" src="{{ '/pages/about/media/PhotoOfJake.jpg' | relative_url }}" alt="Photo of Jake" loading="eager">
   <div class="about-hero-copy">
     <p class="about-eyebrow">Game Developer · Educator · Patent Agent</p>
     <h2 id="about-name">Hello!</h2>
