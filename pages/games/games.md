@@ -11,7 +11,7 @@ description: A collection of games and prototypes I’ve created with small team
       <p class="card-label">Completed game</p>
       <h2>Stellar Archipelago</h2>
       <p>A resource collection and building game about shaping a chain of worlds.</p>
-      <a class="card-link" href="https://store.steampowered.com/app/3295680/Stellar_Archipelago/?curator_clanid=45082142">Visit the Steam page <span aria-hidden="true">↗</span></a>
+      <a class="card-link" href="https://store.steampowered.com/app/3295680/Stellar_Archipelago/?curator_clanid=45082142">Purchase on Steam<span aria-hidden="true">↗</span></a>
     </div>
   </article>
 
@@ -23,7 +23,7 @@ description: A collection of games and prototypes I’ve created with small team
       <p class="card-label">Completed game · free to play</p>
       <h2>Merchant Isle</h2>
       <p>A cozy adventure made with a small team of fellow developers.</p>
-      <a class="card-link" href="https://store.steampowered.com/app/2722600/Merchant_Isle/">Play on Steam <span aria-hidden="true">↗</span></a>
+      <a class="card-link" href="https://store.steampowered.com/app/2722600/Merchant_Isle/">Play for free on Steam<span aria-hidden="true">↗</span></a>
     </div>
   </article>
   <article class="project-card project-released">
