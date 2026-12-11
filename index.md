@@ -16,10 +16,13 @@ description: Game developer, educator, and patent agent building playful systems
 
 <section class="project-grid" aria-label="Featured projects">
   <article class="project-card project-current">
-    <p class="card-label">In development</p>
-    <h2>Stellar Archipelago</h2>
-    <p>A resource collection and building game about shaping a chain of worlds.</p>
-    <a class="card-link" href="https://store.steampowered.com/app/3295680/Stellar_Archipelago/?curator_clanid=45082142">Visit the Steam page <span aria-hidden="true">↗</span></a>
+    <img src="{{ '/Media/StellarArchipelago_MainCapsule.png' | relative_url }}" alt="Stellar Archipelago game art showing an explorer on an asteroid beneath the game title" loading="lazy">
+    <div class="project-card-copy">
+      <p class="card-label">In development</p>
+      <h2>Stellar Archipelago</h2>
+      <p>A resource collection and building game about shaping a chain of worlds.</p>
+      <a class="card-link" href="https://store.steampowered.com/app/3295680/Stellar_Archipelago/?curator_clanid=45082142">Visit the Steam page <span aria-hidden="true">↗</span></a>
+    </div>
   </article>
   <article class="project-card project-released">
     <img src="{{ '/Media/MerchantIsleCapsule_616x353.jpg' | relative_url }}" alt="Merchant Isle game art: a colorful island rising from the sea" loading="lazy">

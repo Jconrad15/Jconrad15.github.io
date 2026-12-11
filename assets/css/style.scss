@@ -41,11 +41,8 @@ a:hover { color: var(--accent-dark); }
 .text-link, .card-link { font-weight: 700; text-decoration: none; }
 .project-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; }
 .project-card { overflow: hidden; border: 1px solid var(--line); border-radius: .8rem; background: white; box-shadow: 0 10px 30px rgba(31,43,54,.055); }
-.project-current { display: flex; min-height: 22rem; flex-direction: column; justify-content: flex-end; padding: 2rem; color: white; background: linear-gradient(150deg, rgba(15,34,52,.05), rgba(15,34,52,.93)), url("../../Media/EventfulTitleImage.png") center 46% / cover; }
-.project-current h2 { color: white; font-size: 2rem; }
-.project-current p:not(.card-label) { max-width: 24rem; color: rgba(255,255,255,.87); }
-.project-current .card-label { color: #ffcf87; }
-.project-current .card-link { color: white; }
+.project-current img { display: block; width: 100%; aspect-ratio: 616 / 353; object-fit: cover; }
+
 .project-released img { display: block; width: 100%; aspect-ratio: 616 / 353; object-fit: cover; }
 .project-card-copy { padding: 1.25rem 1.5rem 1.5rem; }
 .project-card-copy h2 { margin: 0 0 .35rem; font-size: 1.5rem; }
