@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Procedural Generation
-description: Small experiments in procedural art and game systems.
+description: Small experiments in procedural art and game systems
 ---
 
 <section class="project-grid" aria-label="Procedural generation projects">

@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Jacob Hermann-Traxler
-description: Game developer, educator, and patent agent building playful systems.
+description: Game developer, educator, and patent agent building playful systems
 ---
 
 <section class="home-intro" aria-labelledby="intro-title">

@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Paintings
-description: A selection of my oil paintings.
+description: A selection of my oil paintings
 ---
 
 <section class="painting-featured" aria-label="Featured painting">

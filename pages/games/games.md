@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Games
-description: A collection of games and prototypes I’ve created with small teams.
+description: A collection of games and prototypes I’ve created with small teams
 ---
 
 <section class="project-grid" aria-label="Games">
