@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Games
-description: --
+description: Independent games and prototypes I’ve made with small teams.
 ---
 
 ## In Progress Games

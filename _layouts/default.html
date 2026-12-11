@@ -19,11 +19,13 @@
       <h1 class="project-name">{{ page.title | default: site.title | default: site.github.repository_name }}</h1>
       <h2 class="project-tagline">{{ page.description | default: site.description | default: site.github.project_tagline }}</h2>
       
-      <a href="{{ site.github.url}}" class="btn">Home</a>
-      <a href="{{ site.github.url}}/pages/games/games" class="btn">Games</a>
-      <a href="{{ site.github.url}}/pages/procgen/procgen" class="btn">Proc Gen</a>
-      <a href="{{ site.github.url}}/pages/painting/painting" class="btn">Paintings</a>
-      <a href="{{ site.github.url}}/pages/about/about" class="btn">About</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a>
+        <a href="{{ '/pages/games/games' | relative_url }}"{% if page.url contains '/pages/games/' %} aria-current="page"{% endif %}>Games</a>
+        <a href="{{ '/pages/procgen/procgen' | relative_url }}"{% if page.url contains '/pages/procgen/' %} aria-current="page"{% endif %}>Procedural work</a>
+        <a href="{{ '/pages/painting/painting' | relative_url }}"{% if page.url contains '/pages/painting/' %} aria-current="page"{% endif %}>Paintings</a>
+        <a href="{{ '/pages/about/about' | relative_url }}"{% if page.url contains '/pages/about/' %} aria-current="page"{% endif %}>About</a>
+      </nav>
       
     </header>
 
@@ -31,7 +33,13 @@
       {{ content }}
 
       <footer class="site-footer">
-
+        <span>Jacob Hermann-Traxler</span>
+        <div class="footer-links" aria-label="Social links">
+          <a href="https://github.com/Jconrad15">GitHub</a>
+          <a href="https://www.youtube.com/@game_dever">YouTube</a>
+          <a href="https://gogodinosaur.itch.io/">itch.io</a>
+          <a href="https://www.linkedin.com/in/jacob-hermann-traxler-4b704b88/">LinkedIn</a>
+        </div>
       </footer>
     </main>
   </body>

@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Procedural Generation 
-description: --
+description: Small experiments in procedural art and game systems.
 ---
 
 ## Procedural Generation

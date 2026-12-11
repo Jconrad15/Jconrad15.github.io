@@ -1,7 +1,7 @@
 ---
 layout: default
 title: About
-description: --
+description: A little about my work, background, and interests.
 ---
 
 ## About

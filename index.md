@@ -1,24 +1,42 @@
 ---
 layout: default
 title: Jacob Hermann-Traxler
-description: Welcome!
+description: Game developer, educator, and patent agent building playful systems.
 ---
 
-## Hi! I’m Jacob!
+<section class="home-intro" aria-labelledby="intro-title">
+  <p class="eyebrow">Games · systems · procedural worlds</p>
+  <h2 id="intro-title">Hello, I’m Jacob.</h2>
+  <p class="intro-copy">I’m an indie game developer, educator, and patent agent. I’m drawn to games where thoughtfully designed systems make room for surprising stories and emergent play.</p>
+  <div class="intro-actions">
+    <a class="button button-primary" href="{{ '/pages/games/games' | relative_url }}">Explore my games</a>
+    <a class="text-link" href="{{ '/pages/about/about' | relative_url }}">A little about me <span aria-hidden="true">→</span></a>
+  </div>
+</section>
 
-I'm a game developer, educator, and patent agent.
+<section class="project-grid" aria-label="Featured projects">
+  <article class="project-card project-current">
+    <p class="card-label">In development</p>
+    <h2>Stellar Archipelago</h2>
+    <p>A resource collection and building game about shaping a chain of worlds.</p>
+    <a class="card-link" href="https://store.steampowered.com/app/3295680/Stellar_Archipelago/?curator_clanid=45082142">Visit the Steam page <span aria-hidden="true">↗</span></a>
+  </article>
+  <article class="project-card project-released">
+    <img src="{{ '/Media/MerchantIsleCapsule_616x353.jpg' | relative_url }}" alt="Merchant Isle game art: a colorful island rising from the sea" loading="lazy">
+    <div class="project-card-copy">
+      <p class="card-label">Released · free to play</p>
+      <h2>Merchant Isle</h2>
+      <p>A cozy adventure made with a small team of fellow developers.</p>
+      <a class="card-link" href="https://store.steampowered.com/app/2722600/Merchant_Isle/">Play on Steam <span aria-hidden="true">↗</span></a>
+    </div>
+  </article>
+</section>
 
-I am passionate about emergent gameplay that arises due to carefully crafted systems and procedural generation. 
-
-Currently, I am developing Stellar Archipelago - a resource collection and building game [Wishlist on Steam](https://store.steampowered.com/app/3295680/Stellar_Archipelago/?curator_clanid=45082142)
-
-Previously, I released Merchant Isle – a cozy adventure game. [Merchant Isle is free on Steam!](https://store.steampowered.com/app/2722600/Merchant_Isle/)
-
-## Social
-<img src="/Media/youtubelogo.png" width="20" title="YouTube Logo" alt="YouTube Logo"/>   [game_dever](https://www.youtube.com/@game_dever)
-
-<img src="/Media/itchlogo.png" width="20" title="Itch Logo" alt="Itch Logo"/>   [gogodinosaur](https://gogodinosaur.itch.io/)
-
-<img src="/Media/githublogo.png" width="20" title="GitHub Logo" alt="GitHub Logo"/>   [Jconrad15](https://github.com/Jconrad15)
-
-<img src="/Media/linkedinlogo.png" width="20" title="Linkedin Logo" alt="Linkedin Logo"/>   [Jacob](https://www.linkedin.com/in/jacob-hermann-traxler-4b704b88/)
+<section class="more-work">
+  <h2>Curious about the process?</h2>
+  <p>Explore my procedural generation experiments, or take a look at my oil paintings.</p>
+  <div class="more-links">
+    <a href="{{ '/pages/procgen/procgen' | relative_url }}">Procedural work <span aria-hidden="true">→</span></a>
+    <a href="{{ '/pages/painting/painting' | relative_url }}">Paintings <span aria-hidden="true">→</span></a>
+  </div>
+</section>
