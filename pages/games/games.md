@@ -29,7 +29,7 @@ description: A collection of games and prototypes I’ve created with small team
   <article class="project-card project-released">
     <img src="{{ '/Media/Q2KCapsule.png' | relative_url }}" alt="Colorful pixel art title for Q2K" loading="lazy">
     <div class="project-card-copy">
-      <p class="card-label">Completed game</p>
+      <p class="card-label">Game Jam</p>
       <h2>Q2K</h2>
       <p>A retro-styled game built around a bold pixel art look.</p>
       <a class="card-link" href="https://bunppang.itch.io/q2k">Play Q2K <span aria-hidden="true">↗</span></a>
@@ -38,7 +38,7 @@ description: A collection of games and prototypes I’ve created with small team
   <article class="project-card project-released">
     <img src="{{ '/Media/EvolvingCompanionsCapsule.png' | relative_url }}" alt="Pixel art companions in Evolving Companions" loading="lazy">
     <div class="project-card-copy">
-      <p class="card-label">Completed game</p>
+      <p class="card-label">Game Jam</p>
       <h2>Evolving Companions</h2>
       <p>Meet and grow a collection of pixel art companions.</p>
       <a class="card-link" href="https://gogodinosaur.itch.io/evolving-companions">Play Evolving Companions <span aria-hidden="true">↗</span></a>
@@ -47,7 +47,7 @@ description: A collection of games and prototypes I’ve created with small team
   <article class="project-card project-released">
     <img src="{{ '/Media/HexCavernsCapsule.png' | relative_url }}" alt="Hex based dungeon gameplay from Hex Caverns" loading="lazy">
     <div class="project-card-copy">
-      <p class="card-label">Completed game</p>
+      <p class="card-label">Game Jam</p>
       <h2>Hex Caverns</h2>
       <p>Explore a dangerous dungeon built from hexagonal rooms.</p>
       <a class="card-link" href="https://gogodinosaur.itch.io/hex-caverns">Play Hex Caverns <span aria-hidden="true">↗</span></a>
@@ -56,8 +56,8 @@ description: A collection of games and prototypes I’ve created with small team
   <article class="project-card project-released">
     <img src="{{ '/Media/DinoBanner_SeeMore.png' | relative_url }}" alt="Pixel art dinosaur" loading="lazy">
     <div class="project-card-copy">
-      <p class="card-label">More projects</p>
-      <h2>More games</h2>
+      <p class="card-label">Additional</p>
+      <h2>More Projects</h2>
       <p>Browse more games and experiments on itch.io.</p>
       <a class="card-link" href="https://gogodinosaur.itch.io/">See all projects <span aria-hidden="true">↗</span></a>
     </div>
