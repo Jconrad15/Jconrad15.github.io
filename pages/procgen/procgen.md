@@ -37,7 +37,7 @@ description: Small experiments in procedural art and game systems.
     <div class="project-card-copy">
       <p class="card-label">Procedural project</p>
       <h2>Stylized Cities</h2>
-      <p>A procedural city generator with a colorful low-poly style.</p>
+      <p>A procedural city generator with a colorful style.</p>
       <a class="card-link" href="https://gogodinosaur.itch.io/vibrant-city">View the project <span aria-hidden="true">↗</span></a>
     </div>
   </article>
@@ -46,7 +46,7 @@ description: Small experiments in procedural art and game systems.
     <div class="project-card-copy">
       <p class="card-label">Procedural project</p>
       <h2>Procedural Signatures</h2>
-      <p>Generate a unique signature from a name.</p>
+      <p>Generate a unique random signature.</p>
       <a class="card-link" href="https://gogodinosaur.itch.io/digital-signatures">View the project <span aria-hidden="true">↗</span></a>
     </div>
   </article>
