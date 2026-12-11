@@ -60,6 +60,19 @@ img { max-width: 100%; height: auto; }
 .main-content > img { display: block; margin: 1rem auto; }
 #content a:focus-visible, .site-nav a:focus-visible { outline: 3px solid #e5a642; outline-offset: 3px; }
 
+.painting-featured { max-width: 46rem; margin: 1.25rem auto 2.5rem; }
+.painting-featured h2 { margin-bottom: .8rem; }
+.painting-featured figure {
+  margin: 0;
+  padding: .5rem;
+  border: 1px solid var(--line);
+  border-radius: .6rem;
+  background: white;
+  box-shadow: 0 8px 24px rgba(31,43,54,.06);
+}
+.painting-featured img { display: block; width: 100%; height: auto; border-radius: .25rem; }
+.painting-featured a { display: block; }
+.painting-featured a:focus-visible { outline: 3px solid #e5a642; outline-offset: 3px; }
 .painting-gallery {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
@@ -80,8 +93,11 @@ img { max-width: 100%; height: auto; }
 .painting-gallery img {
   display: block;
   width: 100%;
+  aspect-ratio: 3 / 4;
   height: auto;
+  object-fit: contain;
   border-radius: .25rem;
+  background: #f2f0eb;
   transition: transform .2s ease;
 }
 .painting-gallery a:hover img { transform: scale(1.025); }
