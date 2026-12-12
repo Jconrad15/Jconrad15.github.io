@@ -65,7 +65,8 @@ img { max-width: 100%; height: auto; }
   grid-template-columns: minmax(8rem, 1fr) minmax(0, 3fr);
   align-items: center;
   gap: 2rem;
-  margin: .5rem 0 2rem;
+  max-width: 54rem;
+  margin: .5rem auto 2rem;
 }
 .about-portrait {
   display: block;
