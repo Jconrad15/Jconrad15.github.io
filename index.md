@@ -6,7 +6,7 @@ description: Game developer, educator, and patent agent building playful systems
 
 <section class="home-intro" aria-labelledby="intro-title">
   <p class="eyebrow">Games · systems · procedural worlds</p>
-  <h2 id="intro-title">Hello, I’m Jacob.</h2>
+  <h2 id="intro-title">Hi, I’m Jake!</h2>
   <p class="intro-copy">I’m an indie game developer, educator, and patent agent. I’m drawn to games where thoughtfully designed systems make room for surprising stories and emergent play.</p>
   <div class="intro-actions">
     <a class="button button-primary" href="{{ '/pages/games/games' | relative_url }}">Explore my games</a>
