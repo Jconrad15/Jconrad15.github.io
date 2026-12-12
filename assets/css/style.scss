@@ -70,7 +70,7 @@ img { max-width: 100%; height: auto; }
 .about-portrait {
   display: block;
   width: 100%;
-  max-width: 22rem;
+  max-width: 11rem;
   height: auto;
   margin: 0 auto;
   border-radius: .7rem;
@@ -83,7 +83,7 @@ img { max-width: 100%; height: auto; }
   letter-spacing: .06em;
 }
 .about-hero-copy h2 { margin-top: 0; font-size: clamp(2rem, 4vw, 3rem); }
-.about-lead { color: var(--muted); font-size: 1.12rem; line-height: 1.75; }
+.about-lead { color: var(--muted); font-size: 1.12rem; line-height: 1.75; text-align: justify; }
 .about-story { max-width: 54rem; margin: 0 auto; }
 .about-focus { padding-left: 1.35rem; }
 .about-focus li { margin-bottom: .55rem; }
@@ -135,7 +135,7 @@ img { max-width: 100%; height: auto; }
   .main-content { padding: 1.75rem 1.1rem 1rem; }
   .project-grid { grid-template-columns: 1fr; }
   .about-hero { grid-template-columns: 1fr; gap: 1.25rem; }
-  .about-portrait { max-width: 20rem; }
+  .about-portrait { max-width: 10rem; }
   .project-current { min-height: 18rem; }
   .site-footer { flex-direction: column; }
 }
