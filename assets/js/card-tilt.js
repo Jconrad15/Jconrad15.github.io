@@ -16,12 +16,14 @@
         cancelAnimationFrame(frameId);
         frameId = null;
       }
+      card.classList.remove("is-tilting");
       card.style.removeProperty("--tilt-x");
       card.style.removeProperty("--tilt-y");
     };
 
     card.addEventListener("pointermove", (event) => {
       if (event.pointerType !== "mouse") return;
+      card.classList.add("is-tilting");
       pointerX = event.clientX;
       pointerY = event.clientY;
 

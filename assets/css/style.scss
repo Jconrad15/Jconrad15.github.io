@@ -48,8 +48,9 @@ a:hover { color: var(--accent-dark); }
   box-shadow: 0 10px 30px rgba(31,43,54,.055);
   transform: perspective(900px) rotateX(var(--tilt-x, 0deg)) rotateY(var(--tilt-y, 0deg)) translateY(0);
   transform-style: preserve-3d;
-  transition: transform .22s ease, box-shadow .22s ease;
+  transition: transform .4s cubic-bezier(.2, .65, .3, 1), box-shadow .22s ease;
 }
+.project-card.is-tilting { transition: transform 75ms linear, box-shadow .22s ease; }
 .project-card:focus-within {
   transform: perspective(900px) rotateX(0deg) rotateY(0deg) translateY(-3px);
   box-shadow: 0 15px 34px rgba(31,43,54,.12);
