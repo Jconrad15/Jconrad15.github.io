@@ -2,7 +2,7 @@
   const cards = document.querySelectorAll(".project-grid .project-card");
   const finePointer = window.matchMedia("(hover: hover) and (pointer: fine)");
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-  const maxTilt = 10;
+  const maxTilt = 3;
 
   if (!cards.length || !finePointer.matches || reducedMotion.matches) return;
 
