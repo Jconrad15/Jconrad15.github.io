@@ -6,7 +6,7 @@ description: A collection of games and prototypes I’ve created with small team
 
 <section class="project-grid" aria-label="Games">
   <article class="project-card project-current">
-    <img src="{{ '/Media/StellarArchipelago_MainCapsule.png' | relative_url }}" alt="Stellar Archipelago game art showing an explorer on an asteroid beneath the game title" loading="lazy">
+    <a class="project-card-image" href="https://store.steampowered.com/app/3295680/Stellar_Archipelago/?curator_clanid=45082142"><img src="{{ '/Media/StellarArchipelago_MainCapsule.png' | relative_url }}" alt="Stellar Archipelago game art showing an explorer on an asteroid beneath the game title" loading="lazy"></a>
     <div class="project-card-copy">
       <p class="card-label">Completed game</p>
       <h2>Stellar Archipelago</h2>
@@ -18,7 +18,7 @@ description: A collection of games and prototypes I’ve created with small team
 
 
   <article class="project-card project-released">
-    <img src="{{ '/Media/MerchantIsleCapsule_616x353.jpg' | relative_url }}" alt="Merchant Isle game art: a colorful island rising from the sea" loading="lazy">
+    <a class="project-card-image" href="https://store.steampowered.com/app/2722600/Merchant_Isle/"><img src="{{ '/Media/MerchantIsleCapsule_616x353.jpg' | relative_url }}" alt="Merchant Isle game art: a colorful island rising from the sea" loading="lazy"></a>
     <div class="project-card-copy">
       <p class="card-label">Completed game · free to play</p>
       <h2>Merchant Isle</h2>
@@ -27,7 +27,7 @@ description: A collection of games and prototypes I’ve created with small team
     </div>
   </article>
   <article class="project-card project-released">
-    <img src="{{ '/Media/Q2KCapsule.png' | relative_url }}" alt="Colorful pixel art title for Q2K" loading="lazy">
+    <a class="project-card-image" href="https://bunppang.itch.io/q2k"><img src="{{ '/Media/Q2KCapsule.png' | relative_url }}" alt="Colorful pixel art title for Q2K" loading="lazy"></a>
     <div class="project-card-copy">
       <p class="card-label">Game Jam</p>
       <h2>Q2K</h2>
@@ -36,7 +36,7 @@ description: A collection of games and prototypes I’ve created with small team
     </div>
   </article>
   <article class="project-card project-released">
-    <img src="{{ '/Media/EvolvingCompanionsCapsule.png' | relative_url }}" alt="Pixel art companions in Evolving Companions" loading="lazy">
+    <a class="project-card-image" href="https://gogodinosaur.itch.io/evolving-companions"><img src="{{ '/Media/EvolvingCompanionsCapsule.png' | relative_url }}" alt="Pixel art companions in Evolving Companions" loading="lazy"></a>
     <div class="project-card-copy">
       <p class="card-label">Game Jam</p>
       <h2>Evolving Companions</h2>
@@ -45,7 +45,7 @@ description: A collection of games and prototypes I’ve created with small team
     </div>
   </article>
   <article class="project-card project-released">
-    <img src="{{ '/Media/HexCavernsCapsule.png' | relative_url }}" alt="Hex based dungeon gameplay from Hex Caverns" loading="lazy">
+    <a class="project-card-image" href="https://gogodinosaur.itch.io/hex-caverns"><img src="{{ '/Media/HexCavernsCapsule.png' | relative_url }}" alt="Hex based dungeon gameplay from Hex Caverns" loading="lazy"></a>
     <div class="project-card-copy">
       <p class="card-label">Game Jam</p>
       <h2>Hex Caverns</h2>
@@ -54,7 +54,7 @@ description: A collection of games and prototypes I’ve created with small team
     </div>
   </article>
   <article class="project-card project-released">
-    <img src="{{ '/Media/DinoBanner_SeeMore.png' | relative_url }}" alt="Pixel art dinosaur" loading="lazy">
+    <a class="project-card-image" href="https://gogodinosaur.itch.io/"><img src="{{ '/Media/DinoBanner_SeeMore.png' | relative_url }}" alt="Pixel art dinosaur" loading="lazy"></a>
     <div class="project-card-copy">
       <p class="card-label">Additional</p>
       <h2>More Projects</h2>

@@ -16,7 +16,7 @@ description: Game developer, educator, and patent agent building playful systems
 
 <section class="project-grid" aria-label="Featured projects">
   <article class="project-card project-current">
-    <img src="{{ '/Media/StellarArchipelago_MainCapsule.png' | relative_url }}" alt="Stellar Archipelago game art showing an explorer on an asteroid beneath the game title" loading="lazy">
+    <a class="project-card-image" href="https://store.steampowered.com/app/3295680/Stellar_Archipelago/?curator_clanid=45082142"><img src="{{ '/Media/StellarArchipelago_MainCapsule.png' | relative_url }}" alt="Stellar Archipelago game art showing an explorer on an asteroid beneath the game title" loading="lazy"></a>
     <div class="project-card-copy">
       <p class="card-label">Released</p>
       <h2>Stellar Archipelago</h2>
@@ -25,7 +25,7 @@ description: Game developer, educator, and patent agent building playful systems
     </div>
   </article>
   <article class="project-card project-released">
-    <img src="{{ '/Media/MerchantIsleCapsule_616x353.jpg' | relative_url }}" alt="Merchant Isle game art: a colorful island rising from the sea" loading="lazy">
+    <a class="project-card-image" href="https://store.steampowered.com/app/2722600/Merchant_Isle/"><img src="{{ '/Media/MerchantIsleCapsule_616x353.jpg' | relative_url }}" alt="Merchant Isle game art: a colorful island rising from the sea" loading="lazy"></a>
     <div class="project-card-copy">
       <p class="card-label">Released · free to play</p>
       <h2>Merchant Isle</h2>

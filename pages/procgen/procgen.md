@@ -6,7 +6,7 @@ description: Small experiments in procedural art and game systems
 
 <section class="project-grid" aria-label="Procedural generation projects">
   <article class="project-card project-released">
-    <img src="{{ '/Media/EvolutionarySearchAlgorithm_Capsule.png' | relative_url }}" alt="Generated map layouts compared across two evolutionary search generations" loading="lazy">
+    <a class="project-card-image" href="https://gogodinosaur.itch.io/evolutionary-map-pathway"><img src="{{ '/Media/EvolutionarySearchAlgorithm_Capsule.png' | relative_url }}" alt="Generated map layouts compared across two evolutionary search generations" loading="lazy"></a>
     <div class="project-card-copy">
       <p class="card-label">Procedural project</p>
       <h2>Evolutionary Search Algorithm</h2>
@@ -15,7 +15,7 @@ description: Small experiments in procedural art and game systems
     </div>
   </article>
   <article class="project-card project-released">
-    <img src="{{ '/Media/BezierCurvePerlinTerrain_Capsule.png' | relative_url }}" alt="Procedurally generated terrain shaped with curves and noise" loading="lazy">
+    <a class="project-card-image" href="https://gogodinosaur.itch.io/bezier-curve-perlin-terrain"><img src="{{ '/Media/BezierCurvePerlinTerrain_Capsule.png' | relative_url }}" alt="Procedurally generated terrain shaped with curves and noise" loading="lazy"></a>
     <div class="project-card-copy">
       <p class="card-label">Procedural project</p>
       <h2>Bezier Curve Perlin Terrain</h2>
@@ -24,7 +24,7 @@ description: Small experiments in procedural art and game systems
     </div>
   </article>
   <article class="project-card project-released">
-    <img src="{{ '/Media/InteractiveLSystemTrees_Capsule.png' | relative_url }}" alt="Interactive L-system tree generator with adjustable growth controls" loading="lazy">
+    <a class="project-card-image" href="https://gogodinosaur.itch.io/interactive-l-system-trees"><img src="{{ '/Media/InteractiveLSystemTrees_Capsule.png' | relative_url }}" alt="Interactive L-system tree generator with adjustable growth controls" loading="lazy"></a>
     <div class="project-card-copy">
       <p class="card-label">Procedural project</p>
       <h2>Interactive L-system Trees</h2>
@@ -33,7 +33,7 @@ description: Small experiments in procedural art and game systems
     </div>
   </article>
   <article class="project-card project-released">
-    <img src="{{ '/Media/StylizedCities_Capsule.png' | relative_url }}" alt="Stylized procedural city made of colorful low-poly buildings" loading="lazy">
+    <a class="project-card-image" href="https://gogodinosaur.itch.io/vibrant-city"><img src="{{ '/Media/StylizedCities_Capsule.png' | relative_url }}" alt="Stylized procedural city made of colorful low-poly buildings" loading="lazy"></a>
     <div class="project-card-copy">
       <p class="card-label">Procedural project</p>
       <h2>Stylized Cities</h2>
@@ -42,7 +42,7 @@ description: Small experiments in procedural art and game systems
     </div>
   </article>
   <article class="project-card project-released">
-    <img src="{{ '/Media/ProceduralSignatures_Capsule.png' | relative_url }}" alt="A generated handwritten signature displayed on a name line" loading="lazy">
+    <a class="project-card-image" href="https://gogodinosaur.itch.io/digital-signatures"><img src="{{ '/Media/ProceduralSignatures_Capsule.png' | relative_url }}" alt="A generated handwritten signature displayed on a name line" loading="lazy"></a>
     <div class="project-card-copy">
       <p class="card-label">Procedural project</p>
       <h2>Procedural Signatures</h2>

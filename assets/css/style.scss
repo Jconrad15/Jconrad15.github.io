@@ -62,6 +62,7 @@ a:hover { color: var(--accent-dark); }
   }
 }
 
+.project-card-image { display: block; line-height: 0; }
 .project-current img { display: block; width: 100%; aspect-ratio: 616 / 353; object-fit: cover; }
 
 .project-released img { display: block; width: 100%; aspect-ratio: 616 / 353; object-fit: cover; }
