@@ -22,7 +22,7 @@ engine_and_tools:
 time_spent: One year
 team: Lead of three
 store_url: https://store.steampowered.com/app/2722600/Merchant_Isle/
-store_label: Play for free on Steam
+store_label: View on Steam
 ---
 
 ### Role and Collaboration
