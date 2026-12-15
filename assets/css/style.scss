@@ -72,12 +72,14 @@ a:hover { color: var(--accent-dark); }
 .home-cta {
   margin: 1rem 0;
   padding: 1.5rem 1.75rem;
+  border: 1px solid var(--line);
   border-radius: .8rem;
-  background: var(--warm);
+  background: #e6f0ed;
+  text-align: right;
 }
 .home-cta h2 { margin-top: 0; font-size: 1.45rem; }
-.home-cta p { max-width: 42rem; margin: .6rem 0; color: var(--muted); }
-.home-cta .intro-actions { justify-content: flex-start; margin-top: 1rem; }
+.home-cta p { max-width: 42rem; margin: .6rem 0 .6rem auto; color: var(--muted); }
+.home-cta .intro-actions { justify-content: flex-end; margin-top: 1rem; }
 .more-work { margin: 3rem 0 1rem; padding: 1.5rem 1.75rem; border-radius: .8rem; background: var(--warm); }
 .more-work h2 { margin-top: 0; font-size: 1.45rem; }
 .more-work p { color: var(--muted); }
