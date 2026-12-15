@@ -36,10 +36,19 @@ description: Game developer, educator, and patent agent building playful systems
 </section>
 
 <section class="more-work">
-  <h2>Interest in more?</h2>
+  <h2>Interested in more?</h2>
   <p>Explore my procedural generation experiments, or take a look at my oil paintings.</p>
   <div class="more-links">
     <a href="{{ '/pages/procgen/procgen' | relative_url }}">Procedural work <span aria-hidden="true">→</span></a>
     <a href="{{ '/pages/painting/painting' | relative_url }}">Paintings <span aria-hidden="true">→</span></a>
+  </div>
+</section>
+
+<section class="home-cta" aria-labelledby="home-cta-title">
+  <h2 id="home-cta-title">Have a project or question?</h2>
+  <p>Whether you’re interested in games or procedural tools, I’d be glad to connect.</p>
+  <div class="intro-actions">
+    <a class="button button-primary" href="https://www.linkedin.com/in/jacob-hermann-traxler-4b704b88/">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
+    <a class="text-link" href="{{ '/pages/about/media/JacobHermann-Traxler_Resume.pdf' | relative_url }}" target="_blank" rel="noopener">View my resume (PDF) <span aria-hidden="true">↗</span></a>
   </div>
 </section>
