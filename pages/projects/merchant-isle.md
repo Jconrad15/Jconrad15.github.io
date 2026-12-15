@@ -1,38 +1,41 @@
 ---
-layout: default
+layout: project
 title: Merchant Isle
 description: A language-based adventure about exploration, trade, and discovery.
+capsule_image: /Media/MerchantIsleCapsule_616x353.jpg
+capsule_alt: Merchant Isle game art showing a colorful island rising from the sea
+project_summary: A language-based adventure about exploring an island, learning to communicate with villagers, and growing into a successful merchant.
+role: Lead developer
+release_date: July 11, 2024
+platforms: PC (Steam)
+skill_focus:
+  - Gameplay design
+  - World layout and mechanics
+  - Programming
+  - Story and UI
+  - Shaders
+engine_and_tools:
+  - Unreal Engine
+  - C++
+  - Blueprints
+time_spent: About one year, including development, marketing, and launch
+team: Three developers; two collaborators contributed smaller portions
+store_url: https://store.steampowered.com/app/2722600/Merchant_Isle/
+store_label: Play for free on Steam
 ---
 
-<p class="eyebrow">Lead developer · Three-person team · One year development </p>
+### Role and Collaboration
 
-<p class="intro-copy">As a language Metroidvania, Merchant Isle invites you to a tranquil world to be immersed in language, trade, and exploration. As you unravel the mystery of your ancestors, you'll negotiate with locals, forage for resources, and uncover hidden secrets. A cozy adventure awaits! </p>
+I was the lead developer on a three-person team. Two other developers contributed smaller portions of the game, while I created most of the project.
 
-## Technology
+### What I Built
 
-- Engine: Unreal Engine
-- Programming: C++ and Blueprints
+My work included gameplay design, world layout, game mechanics, all programming, story, user interfaces, and shaders.
 
-## My Role and Scope
+### Scope and Delivery
 
-I was the lead developer, working with two other developers who contributed smaller portions of the game. I created:
+I took Merchant Isle through development, marketing, and launch in about a year. The Steam page includes the gameplay trailer and the free-to-play build.
 
-- Gameplay design
-- Mechanics
-- Level design
-- All programming
-- Story and user interfaces
-- Shaders
+### Release
 
-## Scope and Delivery
-
-The project brought together game design, world building, programming, narrative, interface, and visual effects. I led the development across those areas and took the game through marketing and launch in about a year.
-
-## Release
-
-Merchant Isle launched as a completely free game on Steam on July 11, 2024. 
-
-
-<p><a class="button button-primary" href="https://store.steampowered.com/app/2722600/Merchant_Isle/">Play Merchant Isle on Steam <span aria-hidden="true">↗</span></a></p>
-
-<p><a class="text-link" href="{{ '/pages/games/games' | relative_url }}">Back to all games <span aria-hidden="true">→</span></a></p>
+Merchant Isle launched on Steam on July 11, 2024.

@@ -1,0 +1,31 @@
+---
+layout: default
+---
+
+<article class="project-page">
+  <section class="project-overview" aria-labelledby="project-title">
+    <img class="project-capsule" src="{{ page.capsule_image | relative_url }}" alt="{{ page.capsule_alt }}" loading="eager">
+    <div class="project-overview-copy">
+      <p class="eyebrow">{{ page.role }}</p>
+      <h2 id="project-title">{{ page.title }}</h2>
+      <p class="project-summary">{{ page.project_summary }}</p>
+      <dl class="project-facts">
+        <div><dt>Release date</dt><dd>{{ page.release_date }}</dd></div>
+        <div><dt>Platforms</dt><dd>{{ page.platforms }}</dd></div>
+        <div><dt>Skill focus</dt><dd>{{ page.skill_focus | join: ", " }}</dd></div>
+        <div><dt>Engine and tools</dt><dd>{{ page.engine_and_tools | join: ", " }}</dd></div>
+        <div><dt>Time spent</dt><dd>{{ page.time_spent }}</dd></div>
+        <div><dt>Team</dt><dd>{{ page.team }}</dd></div>
+      </dl>
+      <div class="project-actions">
+        <a class="button button-primary" href="{{ page.store_url }}">{{ page.store_label }} <span aria-hidden="true">↗</span></a>
+        <a class="text-link" href="{{ '/pages/games/games' | relative_url }}">All games <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="project-details" aria-labelledby="project-details-title">
+    <h2 id="project-details-title">Challenges and Details</h2>
+    <div class="project-story">{{ content }}</div>
+  </section>
+</article>

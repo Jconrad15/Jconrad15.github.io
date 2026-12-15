@@ -1,37 +1,37 @@
 ---
-layout: default
+layout: project
 title: Stellar Archipelago
 description: A solo-developed third-person base builder about building colonies on miniature planets.
+capsule_image: /Media/StellarArchipelago_MainCapsule.png
+capsule_alt: Stellar Archipelago game art showing an explorer on an asteroid beneath the game title
+project_summary: A third-person space western base builder. Gather resources, build colonies on miniature planets, and grow a population able to thrive there.
+role: Solo developer
+release_date: December 16, 2025
+platforms: PC (Steam)
+skill_focus:
+  - Game design
+  - Gameplay systems
+  - 3D modeling
+  - Audio
+  - Trailer production
+engine_and_tools:
+  - Unreal Engine
+  - C++
+  - Blueprints
+time_spent: About one year, including development, marketing, and launch
+team: Solo
+store_url: https://store.steampowered.com/app/3295680/Stellar_Archipelago/
+store_label: View on Steam
 ---
 
-<p class="eyebrow">Solo developer · One year development </p>
+### The Challenge
 
-<p class="intro-copy">Stellar Archipelago is a third-person base builder with a space western flair. Gather resources, build colonies on miniature planets, and grow your population to prove habitability. Unlock the warp junction and open your frontier system to future settlers.
-</p>
+I wanted to make the game I envisioned from scratch as a solo developer while meeting a firm launch deadline. I carried the project through development, marketing, and launch in about a year.
 
-## Technology
+### What I Built
 
-- Engine: Unreal Engine
-- Programming: C++ and Blueprints
+I created the game from scratch, including its 3D models, gameplay systems, design, audio, and trailer.
 
-## My Role and Scope
-
-I created Stellar Archipelago from scratch as a solo developer. My work covered the full game, including:
-
-- 3D models
-- Audio
-- Gameplay systems and game design
-- Trailer production
-- Marketing and launch
-
-## The Challenge
-
-The challenge was delivering the game I envisioned from scratch while managing every part of a solo production and meeting the launch deadline. I carried the project across development, marketing, and release in about a year.
-
-## Release
+### Release
 
 Stellar Archipelago launched on Steam on December 16, 2025.
-
-<p><a class="button button-primary" href="https://store.steampowered.com/app/3295680/Stellar_Archipelago/">View Stellar Archipelago on Steam <span aria-hidden="true">↗</span></a></p>
-
-<p><a class="text-link" href="{{ '/pages/games/games' | relative_url }}">Back to all games <span aria-hidden="true">→</span></a></p>

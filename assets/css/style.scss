@@ -83,6 +83,56 @@ img { max-width: 100%; height: auto; }
 .main-content > img { display: block; margin: 1rem auto; }
 #content a:focus-visible, .site-nav a:focus-visible { outline: 3px solid #e5a642; outline-offset: 3px; }
 
+.project-overview {
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+  align-items: start;
+  gap: 2rem;
+  max-width: 68rem;
+  margin: .5rem auto 3rem;
+}
+.project-capsule {
+  display: block;
+  width: 100%;
+  aspect-ratio: 616 / 353;
+  object-fit: cover;
+  border-radius: .7rem;
+  box-shadow: 0 10px 30px rgba(31,43,54,.08);
+}
+.project-overview-copy > .eyebrow { margin-top: 0; }
+.project-overview-copy h2 { margin-top: 0; font-size: clamp(2rem, 4vw, 2.8rem); }
+.project-summary { color: var(--muted); font-size: 1.08rem; line-height: 1.7; }
+.project-facts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .7rem;
+  margin: 1.5rem 0;
+}
+.project-facts > div {
+  padding: .75rem .85rem;
+  border: 1px solid var(--line);
+  border-radius: .55rem;
+  background: white;
+}
+.project-facts dt {
+  color: var(--accent);
+  font-size: .7rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+.project-facts dd { margin: .25rem 0 0; line-height: 1.5; }
+.project-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.25rem; }
+.project-details {
+  max-width: 58rem;
+  margin: 0 auto;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line);
+}
+.project-details > h2 { margin-bottom: 1.25rem; font-size: 1.65rem; }
+.project-story { color: var(--ink); font-size: 1.04rem; line-height: 1.8; }
+.project-story h3 { margin-top: 1.8rem; font-size: 1.25rem; }
+.project-story p, .project-story ul { max-width: 52rem; }
 .about-hero {
   display: grid;
   grid-template-columns: minmax(8rem, 1fr) minmax(0, 3fr);
@@ -158,6 +208,9 @@ img { max-width: 100%; height: auto; }
   .page-header { padding: 2rem 1rem 1.5rem; }
   .main-content { padding: 1.75rem 1.1rem 1rem; }
   .project-grid { grid-template-columns: 1fr; }
+  .project-overview { grid-template-columns: 1fr; gap: 1.25rem; }
+  .project-facts { grid-template-columns: 1fr; }
+  
   .about-hero { grid-template-columns: 1fr; gap: 1.25rem; }
   .about-portrait { max-width: 5rem; }
   .project-current { min-height: 18rem; }
