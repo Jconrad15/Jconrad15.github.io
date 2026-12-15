@@ -10,7 +10,8 @@ release_date: July 11, 2024
 platforms: PC
 skill_focus:
   - Gameplay design
-  - World layout and mechanics
+  - Level design
+  - Game mechanics
   - Programming
   - Story and UI
   - Shaders
@@ -18,8 +19,8 @@ engine_and_tools:
   - Unreal Engine
   - C++
   - Blueprints
-time_spent: About one year, including development, marketing, and launch
-team: Three developers; two collaborators contributed smaller portions
+time_spent: One year
+team: Lead of three
 store_url: https://store.steampowered.com/app/2722600/Merchant_Isle/
 store_label: Play for free on Steam
 ---
@@ -35,7 +36,3 @@ My work included gameplay design, world layout, game mechanics, all programming,
 ### Scope and Delivery
 
 I took Merchant Isle through development, marketing, and launch in about a year. The Steam page includes the gameplay trailer and the free-to-play build.
-
-### Release
-
-Merchant Isle launched on Steam on July 11, 2024.

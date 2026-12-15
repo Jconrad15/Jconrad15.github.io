@@ -18,7 +18,7 @@ engine_and_tools:
   - Unreal Engine
   - C++
   - Blueprints
-time_spent: About one year, including development, marketing, and launch
+time_spent: One year
 team: Solo
 store_url: https://store.steampowered.com/app/3295680/Stellar_Archipelago/
 store_label: View on Steam
@@ -31,7 +31,3 @@ I wanted to make the game I envisioned from scratch as a solo developer while me
 ### What I Built
 
 I created the game from scratch, including its 3D models, gameplay systems, design, audio, and trailer.
-
-### Release
-
-Stellar Archipelago launched on Steam on December 16, 2025.
