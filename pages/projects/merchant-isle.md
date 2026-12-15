@@ -27,12 +27,9 @@ store_label: Play for free on Steam
 
 ### Role and Collaboration
 
-I was the lead developer on a three-person team. Two other developers contributed smaller portions of the game, while I created most of the project.
+I lead the development of the game and worked with two other creators that contributed to the Steam page, the game's intro sequence, the word art, and some level design. 
 
 ### What I Built
 
-My work included gameplay design, world layout, game mechanics, all programming, story, user interfaces, and shaders.
+My work included gameplay design, level design, game mechanics, all programming, story, user interfaces, and shaders.
 
-### Scope and Delivery
-
-I took Merchant Isle through development, marketing, and launch in about a year. The Steam page includes the gameplay trailer and the free-to-play build.

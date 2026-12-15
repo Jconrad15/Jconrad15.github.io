@@ -26,8 +26,4 @@ store_label: View on Steam
 
 ### The Challenge
 
-I wanted to make the game I envisioned from scratch as a solo developer while meeting a firm launch deadline. I carried the project through development, marketing, and launch in about a year.
-
-### What I Built
-
-I created the game from scratch, including its 3D models, gameplay systems, design, audio, and trailer.
+I wanted to make the game I envisioned from scratch as a solo developer while meeting a firm launch deadline. I carried the project through development, marketing, and launch in about a year. I created everything included in the game, including 3D models, gameplay systems, design, and audio.
