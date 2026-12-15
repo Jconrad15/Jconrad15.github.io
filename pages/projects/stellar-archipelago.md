@@ -7,7 +7,7 @@ capsule_alt: Stellar Archipelago game art showing an explorer on an asteroid ben
 project_summary: A third-person space western base builder. Gather resources, build colonies on miniature planets, and grow a population able to thrive there.
 role: Solo developer
 release_date: December 16, 2025
-platforms: PC (Steam)
+platforms: PC
 skill_focus:
   - Game design
   - Gameplay systems

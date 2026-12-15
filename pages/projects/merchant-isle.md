@@ -4,10 +4,10 @@ title: Merchant Isle
 description: A language-based adventure about exploration, trade, and discovery.
 capsule_image: /Media/MerchantIsleCapsule_616x353.jpg
 capsule_alt: Merchant Isle game art showing a colorful island rising from the sea
-project_summary: A language-based adventure about exploring an island, learning to communicate with villagers, and growing into a successful merchant.
+project_summary: As a language Metroidvania, Merchant Isle invites you to a tranquil world to be immersed in language, trade, and exploration. As you unravel the mystery of your ancestors, you'll negotiate with locals, forage for resources, and uncover hidden secrets. A cozy adventure awaits!
 role: Lead developer
 release_date: July 11, 2024
-platforms: PC (Steam)
+platforms: PC
 skill_focus:
   - Gameplay design
   - World layout and mechanics
