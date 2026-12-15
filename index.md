@@ -22,7 +22,6 @@ description: Indie game developer focused on systems, procedural worlds, and eme
       <p class="card-label">Solo developer · Released 2025</p>
       <h2>Stellar Archipelago</h2>
       <p>A third-person space western base builder about colonies on miniature planets.</p>
-      <a class="card-link" href="https://store.steampowered.com/app/3295680/Stellar_Archipelago/?curator_clanid=45082142">Purchase on Steam <span aria-hidden="true">↗</span></a>
       <a class="text-link" href="{{ '/pages/projects/stellar-archipelago' | relative_url }}">Read my project breakdown <span aria-hidden="true">→</span></a>
     </div>
   </article>
@@ -32,7 +31,6 @@ description: Indie game developer focused on systems, procedural worlds, and eme
       <p class="card-label">Lead developer · Free to play</p>
       <h2>Merchant Isle</h2>
       <p>A language-based adventure about exploration, trade, and discovery.</p>
-      <a class="card-link" href="https://store.steampowered.com/app/2722600/Merchant_Isle/">Play for free on Steam <span aria-hidden="true">↗</span></a>
       <a class="text-link" href="{{ '/pages/projects/merchant-isle' | relative_url }}">Read my project breakdown <span aria-hidden="true">→</span></a>
     </div>
   </article>

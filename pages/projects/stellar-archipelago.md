@@ -4,19 +4,22 @@ title: Stellar Archipelago
 description: A solo-developed third-person base builder about building colonies on miniature planets.
 ---
 
-<p class="eyebrow">Solo developer · About one year from development through launch · Steam</p>
+<p class="eyebrow">Solo developer · One year development </p>
 
-<p class="intro-copy">A third-person space western base builder: gather resources, build colonies on miniature planets, and grow a population able to thrive there.</p>
+<p class="intro-copy">Stellar Archipelago is a third-person base builder with a space western flair. Gather resources, build colonies on miniature planets, and grow your population to prove habitability. Unlock the warp junction and open your frontier system to future settlers.
+</p>
 
 ## Technology
 
 - Engine: Unreal Engine
 - Programming: C++ and Blueprints
+
 ## My Role and Scope
 
 I created Stellar Archipelago from scratch as a solo developer. My work covered the full game, including:
 
-- 3D models and audio
+- 3D models
+- Audio
 - Gameplay systems and game design
 - Trailer production
 - Marketing and launch
@@ -27,7 +30,7 @@ The challenge was delivering the game I envisioned from scratch while managing e
 
 ## Release
 
-Stellar Archipelago launched on Steam on December 16, 2025. The Steam page includes the gameplay trailer and screenshots.
+Stellar Archipelago launched on Steam on December 16, 2025.
 
 <p><a class="button button-primary" href="https://store.steampowered.com/app/3295680/Stellar_Archipelago/">View Stellar Archipelago on Steam <span aria-hidden="true">↗</span></a></p>
 
