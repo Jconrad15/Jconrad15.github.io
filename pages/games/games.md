@@ -8,13 +8,12 @@ description: A collection of games and prototypes I’ve created with small team
   <article class="project-card project-current">
     <a class="project-card-image" href="{{ '/pages/projects/stellar-archipelago' | relative_url }}"><img src="{{ '/Media/StellarArchipelago_MainCapsule.png' | relative_url }}" alt="Stellar Archipelago game art showing an explorer on an asteroid beneath the game title" loading="lazy"></a>
     <div class="project-card-copy">
-      <p class="card-label">Solo developer · Released 2025</p>
+      <p class="card-label">Solo developer</p>
       <h2>Stellar Archipelago</h2>
       <p>A third-person space western base builder about colonies on miniature planets.</p>
       <a class="text-link" href="{{ '/pages/projects/stellar-archipelago' | relative_url }}">Read my project breakdown <span aria-hidden="true">→</span></a>
     </div>
   </article>
-
 
 
   <article class="project-card project-released">
@@ -26,6 +25,7 @@ description: A collection of games and prototypes I’ve created with small team
       <a class="text-link" href="{{ '/pages/projects/merchant-isle' | relative_url }}">Read my project breakdown <span aria-hidden="true">→</span></a>
     </div>
   </article>
+
   <article class="project-card project-released">
     <a class="project-card-image" href="https://bunppang.itch.io/q2k"><img src="{{ '/Media/Q2KCapsule.png' | relative_url }}" alt="Colorful pixel art title for Q2K" loading="lazy"></a>
     <div class="project-card-copy">
@@ -35,6 +35,7 @@ description: A collection of games and prototypes I’ve created with small team
       <a class="card-link" href="https://bunppang.itch.io/q2k">Play Q2K <span aria-hidden="true">↗</span></a>
     </div>
   </article>
+
   <article class="project-card project-released">
     <a class="project-card-image" href="https://gogodinosaur.itch.io/evolving-companions"><img src="{{ '/Media/EvolvingCompanionsCapsule.png' | relative_url }}" alt="Pixel art companions in Evolving Companions" loading="lazy"></a>
     <div class="project-card-copy">
@@ -44,6 +45,7 @@ description: A collection of games and prototypes I’ve created with small team
       <a class="card-link" href="https://gogodinosaur.itch.io/evolving-companions">Play Evolving Companions <span aria-hidden="true">↗</span></a>
     </div>
   </article>
+
   <article class="project-card project-released">
     <a class="project-card-image" href="https://gogodinosaur.itch.io/hex-caverns"><img src="{{ '/Media/HexCavernsCapsule.png' | relative_url }}" alt="Hex based dungeon gameplay from Hex Caverns" loading="lazy"></a>
     <div class="project-card-copy">
@@ -53,6 +55,7 @@ description: A collection of games and prototypes I’ve created with small team
       <a class="card-link" href="https://gogodinosaur.itch.io/hex-caverns">Play Hex Caverns <span aria-hidden="true">↗</span></a>
     </div>
   </article>
+
   <article class="project-card project-released">
     <a class="project-card-image" href="https://gogodinosaur.itch.io/"><img src="{{ '/Media/DinoBanner_SeeMore.png' | relative_url }}" alt="Pixel art dinosaur" loading="lazy"></a>
     <div class="project-card-copy">

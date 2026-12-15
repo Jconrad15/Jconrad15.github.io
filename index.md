@@ -1,11 +1,10 @@
 ---
 layout: default
 title: Jacob Hermann-Traxler
-description: Indie game developer focused on systems, procedural worlds, and emergent play.
+description: Indie game developer focused on systems, procedural worlds, and emergent play
 ---
 
 <section class="home-intro" aria-labelledby="intro-title">
-  <p class="eyebrow">Indie game developer · systems &amp; procedural generation</p>
   <h2 id="intro-title">Hi, I’m Jake!</h2>
   <p class="intro-copy">As an indie game developer, I focus on systemic gameplay and procedural generation. My work includes Stellar Archipelago and Merchant Isle, games built around exploration, experimentation, and player-driven discovery.</p>
   <div class="intro-actions">
@@ -19,7 +18,7 @@ description: Indie game developer focused on systems, procedural worlds, and eme
   <article class="project-card project-current">
     <a class="project-card-image" href="{{ '/pages/projects/stellar-archipelago' | relative_url }}"><img src="{{ '/Media/StellarArchipelago_MainCapsule.png' | relative_url }}" alt="Stellar Archipelago game art showing an explorer on an asteroid beneath the game title" loading="lazy"></a>
     <div class="project-card-copy">
-      <p class="card-label">Solo developer · Released 2025</p>
+      <p class="card-label">Solo developer</p>
       <h2>Stellar Archipelago</h2>
       <p>A third-person space western base builder about colonies on miniature planets.</p>
       <a class="text-link" href="{{ '/pages/projects/stellar-archipelago' | relative_url }}">Read my project breakdown <span aria-hidden="true">→</span></a>

@@ -4,7 +4,7 @@ title: Merchant Isle
 description: A language-based adventure about exploration, trade, and discovery.
 ---
 
-<p class="eyebrow">Lead developer · Three-person team · One year development · Steam</p>
+<p class="eyebrow">Lead developer · Three-person team · One year development </p>
 
 <p class="intro-copy">As a language Metroidvania, Merchant Isle invites you to a tranquil world to be immersed in language, trade, and exploration. As you unravel the mystery of your ancestors, you'll negotiate with locals, forage for resources, and uncover hidden secrets. A cozy adventure awaits! </p>
 
@@ -31,6 +31,7 @@ The project brought together game design, world building, programming, narrative
 ## Release
 
 Merchant Isle launched as a completely free game on Steam on July 11, 2024. 
+
 
 <p><a class="button button-primary" href="https://store.steampowered.com/app/2722600/Merchant_Isle/">Play Merchant Isle on Steam <span aria-hidden="true">↗</span></a></p>
 
