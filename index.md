@@ -10,6 +10,7 @@ description: Game developer, educator, and patent agent building playful systems
   <p class="intro-copy">I’m an indie game developer, educator, and patent agent. I’m drawn to games where thoughtfully designed systems make room for surprising stories and emergent play.</p>
   <div class="intro-actions">
     <a class="button button-primary" href="{{ '/pages/games/games' | relative_url }}">Explore my games</a>
+    <a class="text-link" href="{{ '/pages/about/media/JacobHermann-Traxler_Resume.pdf' | relative_url }}" target="_blank" rel="noopener">View my resume (PDF) <span aria-hidden="true">↗</span></a>
     <a class="text-link" href="{{ '/pages/about/about' | relative_url }}">A little about me <span aria-hidden="true">→</span></a>
   </div>
 </section>
@@ -33,13 +34,4 @@ description: Game developer, educator, and patent agent building playful systems
       <a class="card-link" href="https://store.steampowered.com/app/2722600/Merchant_Isle/">Play for free on Steam <span aria-hidden="true">↗</span></a>
     </div>
   </article>
-</section>
-
-<section class="home-cta" aria-labelledby="home-cta-title">
-  <h2 id="home-cta-title">Have a project or question?</h2>
-  <p>Whether you’re interested in games or procedural tools, I’d be glad to connect.</p>
-  <div class="intro-actions">
-    <a class="button button-primary" href="https://www.linkedin.com/in/jacob-hermann-traxler-4b704b88/">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
-    <a class="text-link" href="{{ '/pages/about/media/JacobHermann-Traxler_Resume.pdf' | relative_url }}" target="_blank" rel="noopener">View my resume (PDF) <span aria-hidden="true">↗</span></a>
-  </div>
 </section>
