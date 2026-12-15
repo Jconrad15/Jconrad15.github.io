@@ -35,15 +35,6 @@ description: Game developer, educator, and patent agent building playful systems
   </article>
 </section>
 
-<section class="more-work">
-  <h2>Interested in more?</h2>
-  <p>Explore my procedural generation experiments, or take a look at my oil paintings.</p>
-  <div class="more-links">
-    <a href="{{ '/pages/procgen/procgen' | relative_url }}">Procedural work <span aria-hidden="true">→</span></a>
-    <a href="{{ '/pages/painting/painting' | relative_url }}">Paintings <span aria-hidden="true">→</span></a>
-  </div>
-</section>
-
 <section class="home-cta" aria-labelledby="home-cta-title">
   <h2 id="home-cta-title">Have a project or question?</h2>
   <p>Whether you’re interested in games or procedural tools, I’d be glad to connect.</p>
